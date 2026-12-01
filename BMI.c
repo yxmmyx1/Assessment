@@ -19,5 +19,6 @@ int main() {
    printf("BMI ของคุณคือ : %.2f\n",bmi);
    printf("--------เสร็จสิ้น--------");
    printf("จบโปรเเกรม");
+   printf("จบโปรเเกรม");
     return 0;
 }
