@@ -5,6 +5,9 @@ int main() {
 
    float price, dismount;
    printf("กรอกราคาสินค้า : ");
+    printf("กรอกราคาสินค้า : ");
+     printf("กรอกราคาสินค้า : ");
+      printf("กรอกราคาสินค้า : ");
    scanf("%f", &price);
    printf("เปอร์เซ็นต์ส่วนลด : ");
    scanf("%f", &dismount);

@@ -2,7 +2,8 @@
 #include <stdio.h>
 
 int main() {
-
+    printf("กรอกราคาสินค้า : "); 
+    printf("กรอกราคาสินค้า : ");
    float weight, height,bmi;
    printf("-------คำนวณค่า BMI-------");
    printf("น้ำหนัก (kg): ");
